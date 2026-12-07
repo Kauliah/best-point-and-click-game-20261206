@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lamplight at Low Tide — a point-and-click mystery</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Lamplight at Low Tide: a point-and-click mystery in a lighthouse keeper's cottage"></canvas>
+  <div id="objective" role="status"></div>
+  <div id="cursor-label" aria-hidden="true"></div>
+
+  <div id="dialogue" role="dialog" aria-live="polite">
+    <div id="dialogue-speaker"></div>
+    <div id="dialogue-text"></div>
+    <div id="dialogue-hint"></div>
+  </div>
+
+  <div id="inventory-bar">
+    <div id="inventory-label">Satchel</div>
+    <div id="inventory-strip"></div>
+    <div id="inventory-help">Click an item to hold it, then click the room to use it.</div>
+  </div>
+
+  <div id="title-screen">
+    <h1>Lamplight<br>at Low Tide</h1>
+    <p class="tagline">A point-and-click mystery in a lighthouse keeper’s cottage.</p>
+    <p class="story">Dusk is falling, the storm is an hour off, and the great lamp has gone out.
+      Keeper Bram cannot climb the tower tonight — so it falls to you, Wren, his apprentice.
+      Find the key, wake the cat’s goodwill, open the sea-chest, and light the lamp
+      before the tide turns.</p>
+    <button id="begin-button" type="button">Begin the evening</button>
+    <p class="controls">Mouse to walk, look, talk and take · Click an item, then the room, to use it ·
+      Space advances a conversation · 1–5 pick up items</p>
+  </div>
+
+  <div id="ending" role="dialog" aria-live="polite">
+    <h2>The lamp is lit.</h2>
+    <p>Out across the bay, the beam turns slow and steady, and the ships
+      find the safe water home. Keeper Bram is already asleep by the fire,
+      and Marlow is asleep on your feet.</p>
+    <p id="ending-stats"></p>
+    <button id="play-again" type="button">Play again</button>
+  </div>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
